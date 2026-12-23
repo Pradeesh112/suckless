@@ -1,0 +1,9 @@
+boston-icon-theme
+brave-bin
+devour
+downgrade
+neofetch
+picom-git
+preload
+spotify
+yay
